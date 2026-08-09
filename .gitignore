@@ -1,0 +1,42 @@
+## Build outputs & temporary folders
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+publish/
+dist/
+
+## IDE & Editor files
+.vs/
+.vscode/
+.idea/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.userhost
+*.user
+*.userosscache
+*.sln.docstates
+
+## macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+## Windows system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+## Rider / JetBrains
+*.DotSettings.user
+
+## Test results
+[Tt]est[Rr]esult*/
+coverage/
+
+## Environment & Secrets (Optional local overrides)
+appsettings.Local.json
+*.secret.json
